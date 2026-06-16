@@ -1,6 +1,6 @@
-# Token Insight API
+# Token PnL API
 
-A production-ready REST API that combines CoinGecko market data with AI-powered sentiment analysis, and provides daily PnL analytics for HyperLiquid wallets.
+A REST API that fetches token market data with AI-powered sentiment analysis, and calculates daily PnL for HyperLiquid wallets.
 
 ## Features
 
@@ -25,8 +25,8 @@ A production-ready REST API that combines CoinGecko market data with AI-powered 
 ### 1. Clone the repo
 
 ```bash
-git clone https://github.com/Gaurav2531/token-insight-api.git
-cd token-insight-api
+git clone https://github.com/Gaurav2531/token-pnl-api.git
+cd token-pnl-api
 ```
 
 ### 2. Install dependencies
@@ -57,8 +57,8 @@ Server runs on `http://localhost:3000`.
 ## Docker
 
 ```bash
-docker build -t token-insight-api .
-docker run -p 3000:3000 --env-file .env token-insight-api
+docker build -t token-pnl-api .
+docker run -p 3000:3000 --env-file .env token-pnl-api
 ```
 
 ## Running Tests
